@@ -1,0 +1,1 @@
+Hi, it's about Java collections!
